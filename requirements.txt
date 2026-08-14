@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic
+email-validator
+
+pytest
+pytest-cov
+ruff
+# banditSQLAlchemy>=2.0.41,<3.0
+# Alembic>=1.18,<2.0
+# Pytest>=7.4.0,<8.0
+# pytest-cov>=4.1.0,<5.0
+# pydantic>=2.10.9,<3.0
+# fastapi>=0.111.1,<1.0
+# bandit>=1.9.0,<2.0
+# ruff>=0.0.241,<1.0
+# email-validator>=2.1.0
+# uvicorn>=0.24.0,<1.0
