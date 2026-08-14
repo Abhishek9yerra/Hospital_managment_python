@@ -1,7 +1,7 @@
 from sqlalchemy import String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from  health_manage.database import Base
+from health_manage.database import Base
 
 
 class Patient(Base):

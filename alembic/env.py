@@ -1,8 +1,8 @@
 from logging.config import fileConfig
 
-from alembic import context
 from sqlalchemy import engine_from_config, pool
 
+from alembic import context
 from health_manage.database import Base
 from health_manage.models import Appointment, Doctor, Patient  # noqa: F401
 

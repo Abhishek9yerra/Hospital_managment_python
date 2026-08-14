@@ -2,33 +2,37 @@ from uuid import uuid4
 
 import pytest
 from fastapi.testclient import TestClient
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 
 from health_manage.database import SessionLocal
 from health_manage.main import app
-from health_manage.models import Appointment, Doctor, Patient
 from health_manage.schemas.appointment import AppointmentCreate
 from health_manage.schemas.doctor import DoctorCreate
 from health_manage.schemas.patient import PatientCreate
-from health_manage.services.appointment_service import create_appointment as service_create_appointment
+from health_manage.services.appointment_service import (
+    create_appointment as service_create_appointment,
+)
 from health_manage.services.doctor_service import (
     create_doctor as service_create_doctor,
+)
+from health_manage.services.doctor_service import (
     get_doctor as service_get_doctor,
+)
+from health_manage.services.doctor_service import (
     get_doctors as service_get_doctors,
 )
 from health_manage.services.patient_service import (
     create_patient as service_create_patient,
+)
+from health_manage.services.patient_service import (
     get_patient as service_get_patient,
+)
+from health_manage.services.patient_service import (
     get_patients as service_get_patients,
 )
 
 client = TestClient(app)
 
-
-class DoctorCreate(BaseModel):
-    name: str = Field(min_length=1)
-    specialization: str = Field(min_length=1)
-    email: str | None = None
 
 
 class DoctorResponse(BaseModel):
